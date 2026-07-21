@@ -1,0 +1,17 @@
+{
+  "name": "youtube-summarizer",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "name": "youtube-summarizer",
+  "type": "module",
+    "cli": "node index.js",
+    "web": "node server.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "youtube-transcript-plus": "^1.0.0"
+  }
+}
